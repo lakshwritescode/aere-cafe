@@ -154,8 +154,4 @@ web3/
 
 ---
 
-## 📍 Visit AERÉ
-- **Address**: Plot 14, Main Avenue, Phase II, Model Town, New Delhi, 110009
-- **Hours**: Monday – Sunday, 8:00 AM – 10:30 PM
-- **Contact**: +91 98110 54321 • hello@aerecoffee.in
 
