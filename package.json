@@ -1,0 +1,29 @@
+{
+  "name": "aere-coffee-and-fresh-air",
+  "version": "1.0.0",
+  "description": "AERÉ — Premium 3D Coffee Café & Fresh Air Website (MERN Stack)",
+  "scripts": {
+    "dev": "concurrently --kill-others --names \"SERVER,CLIENT\" --prefix-colors \"yellow,cyan\" \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "coffee",
+    "threejs",
+    "mern",
+    "react",
+    "tailwindcss",
+    "framer-motion",
+    "specialty-coffee",
+    "r3f"
+  ],
+  "author": "AERÉ Craft Roasters",
+  "license": "MIT"
+}
+
